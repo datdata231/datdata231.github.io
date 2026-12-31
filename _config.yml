@@ -3,6 +3,7 @@ title: Tran Tien Dat (Ronin)
 # Used in link previews and search results when a page has no description of its own.
 description: "Tran Tien Dat (Ronin): 6+ years in tech business development, partner relations and growth marketing across Southeast Asia. 200+ partners, $300K+ growth."
 url: https://datdata231.github.io
+baseurl: ""
 
 collections:
   case_studies:
