@@ -77,7 +77,8 @@ const lw=document.getElementById('lenses'),fw=document.getElementById('feat');
 function show(k){[...lw.children].forEach(b=>b.classList.toggle('on',b.dataset.k===k));
 fw.innerHTML=L[k].f.map(([i,h,p])=>`<div class="f"><div class="ic">${i}</div><h3>${h}</h3><p>${p}</p></div>`).join('');}
 Object.entries(L).forEach(([k,v])=>{const b=document.createElement('button');b.className='lens';b.dataset.k=k;b.textContent=v.name;b.onclick=()=>show(k);lw.appendChild(b)});
-show(new URLSearchParams(location.search).get('lens')||'bd');
+const want=new URLSearchParams(location.search).get('lens');
+show(Object.hasOwn(L,want)?want:'bd');
 const Q=[
 ["How did you manage 200+ partners?","At Viction (Ninety Eight) I led a 5 person BD team, segmenting SEA enterprise partners and investors and running a steady relationship cadence."],
 ["What drove the $300K+ growth?","As Growth Lead at OneID in 2024, I combined marketing, community and BD campaigns into one plan."],

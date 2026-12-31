@@ -2,6 +2,17 @@
 {%- unless page.url == '/' %}{% assign home = '/' %}{% endunless -%}
 <nav><div class="bar">
 <a class="logo" href="{{ home }}#">Ronin<b>.</b></a>
-<div class="links hide"><a href="{{ home }}#impact">Impact</a><a href="{{ home }}#lens">Roles</a><a href="{{ home }}#ask">Ask my CV</a></div>
+<button class="menu" id="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navlinks"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h14M3 14h14"/></svg></button>
+<div class="links hide" id="navlinks"><a href="{{ home }}#impact">Impact</a><a href="{{ home }}#lens">Roles</a><a href="{{ home }}#ask">Ask my CV</a></div>
 <a class="btn dark" href="mailto:dattt231@gmail.com">Let's talk</a>
 </div></nav>
+<script>
+{
+const mb=document.getElementById('menu'),nl=document.getElementById('navlinks');
+function setMenu(o){nl.classList.toggle('open',o);mb.setAttribute('aria-expanded',o)}
+mb.onclick=()=>setMenu(!nl.classList.contains('open'));
+nl.onclick=e=>e.target.closest('a')&&setMenu(false);
+document.addEventListener('click',e=>{if(!e.target.closest('nav'))setMenu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nl.classList.contains('open')){setMenu(false);mb.focus()}});
+}
+</script>
