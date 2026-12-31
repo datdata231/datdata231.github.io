@@ -1,0 +1,24 @@
+# Settings for GitHub Pages, which builds the site on every merge to main.
+title: Tran Tien Dat (Ronin)
+url: https://datdata231.github.io
+
+collections:
+  case_studies:
+    output: true
+    permalink: /case-studies/:name/
+  articles:
+    output: true
+    permalink: /articles/:name/
+
+# Every file in these folders gets the shared page layout automatically.
+defaults:
+  - scope: { path: "", type: case_studies }
+    values: { layout: content }
+  - scope: { path: "", type: articles }
+    values: { layout: content }
+
+# Show pages even when their date is still ahead in UTC.
+future: true
+
+exclude:
+  - ADDING-A-PAGE.md

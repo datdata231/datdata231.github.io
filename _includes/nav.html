@@ -1,0 +1,7 @@
+{%- comment -%} On the home page the links jump within the page; on other pages they go to the home page first. {%- endcomment -%}
+{%- unless page.url == '/' %}{% assign home = '/' %}{% endunless -%}
+<nav><div class="bar">
+<a class="logo" href="{{ home }}#">Ronin<b>.</b></a>
+<div class="links hide"><a href="{{ home }}#impact">Impact</a><a href="{{ home }}#lens">Roles</a><a href="{{ home }}#ask">Ask my CV</a></div>
+<a class="btn dark" href="mailto:dattt231@gmail.com">Let's talk</a>
+</div></nav>
