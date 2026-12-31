@@ -23,5 +23,8 @@ defaults:
 # Show pages even when their date is still ahead in UTC.
 future: true
 
+plugins:
+  - jekyll-sitemap
+
 exclude:
   - ADDING-A-PAGE.md
