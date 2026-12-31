@@ -30,6 +30,14 @@ full_title: "Tran Tien Dat (Ronin) | BD, Partnerships and Growth"
 <div class="stat"><div class="n">10K+</div><p>Organic installs from the nationwide AEONMALL Vietnam app launch</p><small>AEONMALL Ha Dong</small></div>
 </div>
 </section>
+{% assign studies = site.case_studies | sort: 'date' | reverse %}{% if studies.size > 0 %}<section id="case-studies" class="reveal">
+<div class="label">Case studies</div>
+<h2>The stories behind the numbers</h2>
+<div class="cards">
+{% for s in studies limit: 3 %}<a class="card" href="{{ s.url }}">{% if s.label %}<div class="label">{{ s.label }}</div>{% endif %}<h3>{{ s.title }}</h3><p>{{ s.description }}</p></a>
+{% endfor %}</div>
+<a class="btn ghost" href="/case-studies/">See all case studies →</a>
+</section>{% endif %}
 <section id="lens" class="reveal">
 <div class="label">Role lenses</div>
 <h2>One career. Four ways to read it.</h2>

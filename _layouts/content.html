@@ -9,6 +9,9 @@ layout: default
 <h1>{{ page.title }}</h1>
 {% if page.description %}<p class="intro">{{ page.description }}</p>{% endif %}
 {% if page.collection == 'articles' %}<p class="meta">{{ page.date | date: "%-d %B %Y" }}</p>{% endif %}
+{% if page.facts %}<dl class="facts">
+{% for f in page.facts %}<div><dt>{{ f.label }}</dt><dd>{{ f.text }}</dd></div>
+{% endfor %}</dl>{% endif %}
 {% if page.results %}<div class="stats">
 {% for r in page.results %}<div class="stat"><div class="n">{{ r.number }}</div><p>{{ r.text }}</p></div>
 {% endfor %}</div>{% endif %}
