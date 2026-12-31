@@ -2,6 +2,7 @@
 title: "Managing 200+ partners across five markets"
 description: "At Viction, I led a 5 person BD team and looked after more than 200 enterprise partners and investors across Southeast Asia."
 label: "Partnerships · Viction"
+logo: "viction.webp"
 date: 2026-12-31
 facts:
   - label: "Role"

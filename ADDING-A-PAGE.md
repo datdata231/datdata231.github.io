@@ -26,6 +26,7 @@ The lines between the two `---` marks describe the page. Keep both marks, and ke
 | `description` | The introduction under the heading, the text on the list page, and the text in link previews. |
 | `date` | Year-month-day. Sets the order in the list. Articles also show it. |
 | `label` | Optional. The small red text above the heading. |
+| `logo` | Optional. A file name from `assets/logos/`, such as `"viction.webp"`. The logo shows on the home page card. |
 | `facts` | Optional. The short row of details, such as role, company and dates. Delete the whole block if you don't need it. |
 | `results` | Optional. The large number cards. Delete the whole block if you don't need it. |
 

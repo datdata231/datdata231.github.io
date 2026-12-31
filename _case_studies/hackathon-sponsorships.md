@@ -2,6 +2,7 @@
 title: "$100K+ in sponsors for a flagship hackathon"
 description: "I pitched and closed more than $100,000 in tier 1 and tier 2 sponsorships for Ninety Eight's flagship Web3 hackathon."
 label: "Sponsorships · Ninety Eight"
+logo: "coin98.webp"
 date: 2026-12-29
 facts:
   - label: "Role"
