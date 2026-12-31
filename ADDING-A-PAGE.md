@@ -22,7 +22,7 @@ The lines between the two `---` marks describe the page. Keep both marks, and ke
 | Line | What it does |
 | --- | --- |
 | `title` | The main heading and the browser tab name. |
-| `description` | The introduction under the heading, and the text on the list page. |
+| `description` | The introduction under the heading, the text on the list page, and the text in link previews. |
 | `date` | Year-month-day. Sets the order in the list. Articles also show it. |
 | `label` | Optional. The small red text above the heading. |
 | `results` | Optional. The large number cards. Delete the whole block if you don't need it. |
