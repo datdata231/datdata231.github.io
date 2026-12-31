@@ -72,14 +72,24 @@ section{margin-bottom:110px}
 footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;padding:30px 0;color:var(--muted);font-size:14px}
 footer .links{gap:18px}
 .reveal{opacity:0;transform:translateY(30px);transition:.8s cubic-bezier(.2,.7,.2,1)}.reveal.in{opacity:1;transform:none}
-@media(max-width:820px){.links.hide{display:none}.stats,.feat,.steps,.chat{grid-template-columns:minmax(0,1fr)}}
+.menu{display:none}
+section[id]{scroll-margin-top:130px}
+@media(max-width:820px){
+nav .bar{position:relative}
+.menu{display:grid;place-items:center;width:48px;height:48px;margin-left:auto;margin-right:8px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.links.hide{display:none}
+.links.hide.open{display:flex;flex-direction:column;gap:0;position:absolute;top:calc(100% + 8px);left:0;right:0;padding:10px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:0 20px 40px -20px rgba(0,0,0,.25)}
+.links.hide.open a{padding:14px 16px;font-size:17px;font-weight:600;color:var(--ink)}
+}
+@media(max-width:820px){.stats,.feat,.steps,.chat{grid-template-columns:minmax(0,1fr)}}
 @media print{nav,.marquee,.ball,.chips{display:none}.reveal{opacity:1;transform:none}section{break-inside:avoid;margin-bottom:40px}.hero{padding:20px 0}}
 </style>
 </head>
 <body>
 <nav><div class="bar">
 <a class="logo" href="#">Ronin<b>.</b></a>
-<div class="links hide"><a href="#impact">Impact</a><a href="#lens">Roles</a><a href="#ask">Ask my CV</a></div>
+<button class="menu" id="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navlinks"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h14M3 14h14"/></svg></button>
+<div class="links hide" id="navlinks"><a href="#impact">Impact</a><a href="#lens">Roles</a><a href="#ask">Ask my CV</a></div>
 <a class="btn dark" href="mailto:dattt231@gmail.com">Let's talk</a>
 </div></nav>
 <header class="hero wrap">
@@ -161,7 +171,8 @@ const lw=document.getElementById('lenses'),fw=document.getElementById('feat');
 function show(k){[...lw.children].forEach(b=>b.classList.toggle('on',b.dataset.k===k));
 fw.innerHTML=L[k].f.map(([i,h,p])=>`<div class="f"><div class="ic">${i}</div><h3>${h}</h3><p>${p}</p></div>`).join('');}
 Object.entries(L).forEach(([k,v])=>{const b=document.createElement('button');b.className='lens';b.dataset.k=k;b.textContent=v.name;b.onclick=()=>show(k);lw.appendChild(b)});
-show(new URLSearchParams(location.search).get('lens')||'bd');
+const want=new URLSearchParams(location.search).get('lens');
+show(Object.hasOwn(L,want)?want:'bd');
 const Q=[
 ["How did you manage 200+ partners?","At Viction (Ninety Eight) I led a 5 person BD team, segmenting SEA enterprise partners and investors and running a steady relationship cadence."],
 ["What drove the $300K+ growth?","As Growth Lead at OneID in 2024, I combined marketing, community and BD campaigns into one plan."],
@@ -173,6 +184,12 @@ Q.forEach(([q,a])=>{const b=document.createElement('button');b.className='chip';
 b.onclick=()=>{ph.insertAdjacentHTML('beforeend',`<div class="msg q">${q}</div>`);
 setTimeout(()=>{ph.insertAdjacentHTML('beforeend',`<div class="msg a">${a}</div>`);while(ph.children.length>7)ph.firstChild.remove()},500)};
 ch.appendChild(b)});
+const mb=document.getElementById('menu'),nl=document.getElementById('navlinks');
+function setMenu(o){nl.classList.toggle('open',o);mb.setAttribute('aria-expanded',o)}
+mb.onclick=()=>setMenu(!nl.classList.contains('open'));
+nl.onclick=e=>e.target.closest('a')&&setMenu(false);
+document.addEventListener('click',e=>{if(!e.target.closest('nav'))setMenu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nl.classList.contains('open')){setMenu(false);mb.focus()}});
 const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 </script>
