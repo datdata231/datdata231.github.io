@@ -42,6 +42,26 @@ full_title: "Tran Tien Dat (Ronin) | BD, Partnerships and Growth"
 {% endfor %}</div>
 <a class="btn ghost" href="/case-studies/">See all case studies →</a>
 </section>{% endif %}
+<section id="experience" class="reveal">
+<div class="label">Experience</div>
+<h2>6+ years, six companies, one thread: partners and growth</h2>
+<ol class="timeline">
+{% for j in site.data.experience %}<li class="job">
+<div class="job-head">{% if j.logo %}<img src="/assets/logos/{{ j.logo }}" alt="" width="44" height="44">{% else %}<span class="mono">{{ j.company | slice: 0 }}</span>{% endif %}<div><h3>{{ j.company }}</h3><p class="role">{{ j.role }}</p><p class="when">{{ j.dates }} · {{ j.about }}</p></div></div>
+{% if j.tracks %}{% for t in j.tracks %}<div class="track-block"><h4>{{ t.name }}</h4><p class="win">{{ t.result }}</p><ul>{% for d in t.did %}<li>{{ d }}</li>{% endfor %}</ul></div>{% endfor %}
+{% else %}<p class="win">{{ j.result }}</p><ul>{% for d in j.did %}<li>{{ d }}</li>{% endfor %}</ul>{% endif %}
+</li>
+{% endfor %}</ol>
+</section>
+<section id="toolkit" class="reveal">
+<div class="label">Education and toolkit</div>
+<h2>What I bring to the table</h2>
+<div class="kit">
+<div class="kit-card"><h3>🎓 Education</h3><ul><li><b>MBA</b>, Swiss Institute of Management and Innovation (SIMI)</li><li><b>BA (Hons) Marketing Management</b>, Staffordshire University at British University Vietnam</li></ul></div>
+<div class="kit-card"><h3>🤝 Business skills</h3><div class="tags"><span>B2B sales and negotiation</span><span>GTM and SEA expansion</span><span>Partnership and account management</span><span>C-level stakeholders</span><span>Pipeline and CRM</span><span>Market research and data</span><span>Public speaking</span><span>Cross-functional leadership</span></div></div>
+<div class="kit-card"><h3>🤖 AI skills I built</h3><ul><li><b>gtemas-cold-outreach</b>: sorts leads into gatekeepers, champions and decision makers, then drafts sequences for each</li><li><b>research-to-playbook</b>: turns technical docs and research into GTM playbooks</li><li><b>package-code-guide</b>: checks repos and packages so commercial and tech teams speak the same language</li><li><b>get-more-perspectives</b>: 3 to 5 viewpoints before a big partnership call</li><li><b>master-questioner</b>: structured questions that find the real bottleneck</li><li><b>prompt-gen</b>: turns rough inputs into precise prompts</li></ul><p class="when">Tools: Claude, Gemini, NotebookLM, Notion, Canva, Google Workspace, Microsoft Office</p></div>
+</div>
+</section>
 <section id="lens" class="reveal">
 <div class="label">Role lenses</div>
 <h2>One career. Four ways to read it.</h2>
