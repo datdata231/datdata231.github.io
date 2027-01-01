@@ -1,9 +1,9 @@
 ---
-title: "One growth plan, $300K+ in annual revenue growth"
-description: "As Growth Lead at OneID, I ran marketing, community and BD as one plan. The campaigns generated more than $300,000 in annual revenue growth in 2024."
+title: "Three functions, one growth plan"
+description: "As Growth Lead at OneID, I ran marketing, community and BD as one plan. The campaigns brought in more than $300,000 in revenue in 2024."
 label: "Growth · OneID"
 logo: "oneid.svg"
-date: 2026-12-30
+date: 2026-12-27
 facts:
   - label: "Role"
     text: "Growth Lead"
@@ -15,7 +15,7 @@ facts:
     text: "Chief Growth Officer"
 results:
   - number: "$300K+"
-    text: "Annual revenue growth generated in 2024"
+    text: "Revenue from the campaigns in 2024"
   - number: "3"
     text: "Functions on one plan: marketing, community and business development"
   - number: "4"
@@ -34,4 +34,4 @@ OneID is the Web3 identity platform in the Ninety Eight group. As Growth Lead I 
 
 ## The result
 
-The activation campaigns generated more than $300,000 in annual revenue growth in 2024.
+The activation campaigns brought in more than $300,000 in revenue in 2024.
