@@ -27,8 +27,8 @@ full_title: "Tran Tien Dat (Ronin) | BD, Partnerships and Growth"
 <h2>Numbers that show up on the P&amp;L</h2>
 <div class="stats">
 <div class="stat"><div class="n">$300K+</div><p>Revenue growth from Marketing, Community &amp; BD campaigns as Growth Lead (2024)</p><small><img src="/assets/logos/oneid.svg" alt="" height="24">OneID · Ninety Eight</small></div>
-<div class="stat"><div class="n">200+</div><p>SEA enterprise partners and investors managed, leading a 5 person BD team</p><small><img src="/assets/logos/viction.webp" alt="" height="24">Viction · Ninety Eight</small></div>
-<div class="stat"><div class="n">$100K+</div><p>Tier 1 and tier 2 sponsorships secured for a flagship Web3 hackathon</p><small><img src="/assets/logos/coin98.webp" alt="" height="24">Ninety Eight · Coin98</small></div>
+<div class="stat"><div class="n">200+</div><p>SEA partners and investors closed, 150 of them from cold outreach, while leading a 5 person BD team</p><small><img src="/assets/logos/viction.webp" alt="" height="24">Viction · Ninety Eight</small></div>
+<div class="stat"><div class="n">$100K+</div><p>Sponsorships in cash and credits secured for the Viction Horizon Startup Hackathon</p><small><img src="/assets/logos/coin98.webp" alt="" height="24">Ninety Eight · Coin98</small></div>
 <div class="stat"><div class="n">18%</div><p>Cold meetings converted into global alliances within 3 months</p><small><img src="/assets/logos/herond.webp" alt="" height="24">Herond Labs</small></div>
 <div class="stat"><div class="n">50+</div><p>Gaming and blockchain partners onboarded in 6 months</p><small>OneChain Technology</small></div>
 <div class="stat"><div class="n">10K+</div><p>Organic installs from the nationwide AEONMALL Vietnam app launch</p><small><img src="/assets/logos/aeonmall.webp" alt="" height="24">AEONMALL Ha Dong</small></div>
@@ -38,7 +38,7 @@ full_title: "Tran Tien Dat (Ronin) | BD, Partnerships and Growth"
 <div class="label">Case studies</div>
 <h2>The stories behind the numbers</h2>
 <div class="cards">
-{% for s in studies limit: 3 %}<a class="card" href="{{ s.url }}">{% if s.logo %}<img class="mark" src="/assets/logos/{{ s.logo }}" alt="" height="48">{% endif %}{% if s.label %}<div class="label">{{ s.label }}</div>{% endif %}<h3>{{ s.title }}</h3><p>{{ s.description }}</p></a>
+{% for s in studies limit: 4 %}<a class="card" href="{{ s.url }}">{% if s.logo %}<img class="mark" src="/assets/logos/{{ s.logo }}" alt="" height="48">{% endif %}{% if s.label %}<div class="label">{{ s.label }}</div>{% endif %}<h3>{{ s.title }}</h3><p>{{ s.description }}</p></a>
 {% endfor %}</div>
 <a class="btn ghost" href="/case-studies/">See all case studies →</a>
 </section>{% endif %}
@@ -69,7 +69,7 @@ full_title: "Tran Tien Dat (Ronin) | BD, Partnerships and Growth"
 </section>
 <section class="cta reveal">
 <h2>Don't leave me on read.</h2>
-<p>Open to Senior BD, Partnerships, Growth and Executive Strategy roles across SEA.</p>
+<p>Open to Senior BD, Partnerships, Growth and Executive Strategy roles across SEA, and to speaking and mentoring invitations.</p>
 <div class="ctas">
 <a class="btn dark" href="mailto:dattt231@gmail.com">dattt231@gmail.com</a>
 <a class="btn ghost" href="https://www.linkedin.com/in/dattt2311">LinkedIn</a>
@@ -90,7 +90,8 @@ Object.entries(L).forEach(([k,v])=>{const b=document.createElement('button');b.c
 const want=new URLSearchParams(location.search).get('lens');
 show(Object.hasOwn(L,want)?want:'bd');
 const Q=[
-["How did you manage 200+ partners?","At Viction, the Layer-1 chain under Ninety Eight, I led a 5 member BD team across Thailand, Indonesia, the Philippines, Malaysia and Vietnam. Together we grew a portfolio of 200+ enterprise investors and strategic partners, and I built the decks the CEO used to pitch tier 1 investors."],
+["How did you manage 200+ partners?","At Viction, the Layer-1 chain under Ninety Eight, I closed 200+ partners and investors myself: 50 from warm connections and 150 from cold outreach. I also led a 5 member BD team across Thailand, Indonesia, the Philippines, Malaysia and Vietnam, and built the decks the CEO used to pitch tier 1 investors."],
+["What is your best deal story?","An infrastructure partner opened with a $1M service package, and the deal looked unlikely to close. I took it over, negotiated with the right person, and closed at $100K. That is 90% below the first offer."],
 ["What drove the $300K+ growth?","As Growth Lead at OneID in 2024, I reported to the Chief Growth Officer and ran Marketing, Community and BD as one team with one quarterly plan. Our user activation campaigns drove mass adoption and $300K+ in annual revenue growth."],
 ["Proof you can open doors fast?","At Herond Labs I ran global B2B outreach from first research to signed agreement: 18% of first prospect meetings became international alliances within 3 months. Before that, at OneChain, I onboarded 50+ partners in 6 months."],
 ["What AI skills have you built?","Six custom AI skills so far, including a multi persona cold outreach engine and a research to playbook workflow for GTM teams. This CV is one too: install it with npx skills add datdata231/interactive-cv."]
