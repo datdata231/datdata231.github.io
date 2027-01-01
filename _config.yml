@@ -1,0 +1,30 @@
+# Settings for GitHub Pages, which builds the site on every merge to main.
+title: Tran Tien Dat (Ronin)
+# Used in link previews and search results when a page has no description of its own.
+description: "Tran Tien Dat (Ronin): 6+ years in tech business development, partner relations and growth marketing across Southeast Asia. 200+ partners, $300K+ growth."
+url: https://datdata231.github.io
+baseurl: ""
+
+collections:
+  case_studies:
+    output: true
+    permalink: /case-studies/:name/
+  articles:
+    output: true
+    permalink: /articles/:name/
+
+# Every file in these folders gets the shared page layout automatically.
+defaults:
+  - scope: { path: "", type: case_studies }
+    values: { layout: content }
+  - scope: { path: "", type: articles }
+    values: { layout: content }
+
+# Show pages even when their date is still ahead in UTC.
+future: true
+
+plugins:
+  - jekyll-sitemap
+
+exclude:
+  - ADDING-A-PAGE.md

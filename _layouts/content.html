@@ -1,0 +1,23 @@
+---
+layout: default
+---
+{%- if page.collection == 'articles' %}{% assign list_url = '/articles/' %}{% assign list_name = 'articles' %}{% assign kind = 'Article' %}
+{%- else %}{% assign list_url = '/case-studies/' %}{% assign list_name = 'case studies' %}{% assign kind = 'Case study' %}{% endif -%}
+<main class="wrap page">
+<article>
+<div class="label">{{ page.label | default: kind }}</div>
+<h1>{{ page.title }}</h1>
+{% if page.description %}<p class="intro">{{ page.description }}</p>{% endif %}
+{% if page.collection == 'articles' %}<p class="meta">{{ page.date | date: "%-d %B %Y" }}</p>{% endif %}
+{% if page.facts %}<dl class="facts">
+{% for f in page.facts %}<div><dt>{{ f.label }}</dt><dd>{{ f.text }}</dd></div>
+{% endfor %}</dl>{% endif %}
+{% if page.results %}<div class="stats">
+{% for r in page.results %}<div class="stat"><div class="n">{{ r.number }}</div><p>{{ r.text }}</p></div>
+{% endfor %}</div>{% endif %}
+<div class="prose">
+{{ content }}
+</div>
+</article>
+<p class="back"><a href="{{ list_url }}">← All {{ list_name }}</a></p>
+</main>
