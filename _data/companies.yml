@@ -13,6 +13,9 @@
 - key: oneid
   name: OneID
   logo: oneid.svg
+- key: onechain
+  name: OneChain
+  logo: onechain.svg
 - key: kingspeed
   name: KingSpeed
   logo: kingspeed.webp
