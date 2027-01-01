@@ -2,6 +2,7 @@
 title: "One growth plan, $300K+ in annual revenue growth"
 description: "As Growth Lead at OneID, I ran marketing, community and BD as one plan. The campaigns generated more than $300,000 in annual revenue growth in 2024."
 label: "Growth · OneID"
+logo: "oneid.svg"
 date: 2026-12-30
 facts:
   - label: "Role"
