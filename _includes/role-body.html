@@ -1,0 +1,4 @@
+{%- assign r = include.r -%}
+{% if r.context %}<p class="ctx"><b>Context:</b> {{ r.context }}</p>{% endif %}
+<div class="cols"><div><h5>What I did</h5><ul>{% for d in r.did %}<li>{{ d }}</li>{% endfor %}</ul></div>
+<div class="res"><h5>Results</h5><ul>{% for x in r.results %}<li>{{ x }}</li>{% endfor %}</ul></div></div>

@@ -1,75 +1,131 @@
 # Work history shown in the Experience section of the home page, newest first.
-# Source: interactive-cv/career-portfolio.md. To add a role, copy a block.
-# "logo" is a file in assets/logos/ (optional). "result" is the headline number.
+# Sources: interactive-cv/career-portfolio.md and the interactive CV page.
+# Fields: facts = short label/value pairs; context = the situation; did = what Dat did;
+# results = outcomes. "tracks" splits one employer into separate roles.
 - company: Herond Labs
   logo: herond.webp
   role: Business Development Collaborator
   dates: Apr 2026 – Sep 2026
+  where: Global, remote
   about: Blockchain and software lab behind the privacy-first Herond Browser.
-  result: 18% of first prospect meetings became international alliances in 3 months
+  facts:
+    - [Scope, Global outbound B2B pipeline and tech alignment]
+    - [Reporting to, C-suite and Head of Product]
+    - [Pace, 3 month conversion sprint]
+  context: Herond needed to break into international markets quickly through outbound B2B partnerships.
   did:
-    - Ran B2B partnership pipelines end to end, from cold outreach and market research to technical alignment and signed agreements.
-    - Set up technical alignment meetings between global partners and Herond's engineering and product teams.
+    - Built targeted cold outreach pipelines and negotiation playbooks for international markets.
+    - Ran each partnership end to end, from market intelligence and first meeting to NDA and commercial MOU.
+    - Acted as the bridge between global partners and Herond's browser engineering and product teams, running the technical alignment sessions.
     - Led global outreach and negotiation strategy.
+  results:
+    - 18% of first prospect meetings became signed international distribution alliances within 3 months.
 
 - company: Ninety Eight (formerly Coin98)
   logo: coin98.webp
   role: Business Development Specialist, two leadership tracks
   dates: May 2023 – Jul 2025
-  about: Leading Vietnamese blockchain and Web3 company.
+  where: Vietnam and Southeast Asia
+  about: Leading Vietnamese blockchain and Web3 company, running the Viction Layer-1 chain, OneID digital identity and a venture arm.
+  facts:
+    - [Mandate, SEA ecosystem growth and revenue]
+    - [Reporting to, CEO and Chief Growth Officer]
+    - [Team, Led a 5 member BD team plus cross-functional squads]
+    - [Markets, Thailand · Indonesia · Philippines · Malaysia · Vietnam]
   tracks:
     - name: Senior BD, Viction (Layer-1 blockchain)
-      result: 200+ enterprise investors and strategic partners
+      context: Viction was expanding across five Southeast Asian markets and needed investors, ecosystem partners and sponsors.
       did:
         - Led partner relations with C-level contacts and go-to-market plans across Thailand, Indonesia, the Philippines, Malaysia and Vietnam.
         - Led and mentored a 5 member BD team to hit department KPIs.
-        - Pitched and secured $100,000+ in tier 1 and tier 2 sponsorships for the flagship hackathon.
-        - Built slide decks and data reports the CEO used to pitch tier 1 investors, and presented annual growth roadmaps to the CEO.
-        - Spoke for Viction as a keynote speaker at blockchain conferences and side events.
-    - name: Growth Lead, OneID
-      result: $300,000+ in annual revenue growth in 2024
+        - Built and ran a regional portfolio of enterprise investors and strategic partners, with a market entry plan for each country.
+        - Pitched and closed tier 1 and tier 2 sponsors for the flagship hackathon.
+        - Prepared investor research, slide decks and data reports the CEO used to pitch tier 1 venture funds.
+        - Presented annual growth roadmaps directly to the CEO.
+        - Represented Viction as a keynote speaker at blockchain conferences and side events.
+      results:
+        - 200+ enterprise investors and strategic partners in the portfolio.
+        - $100,000+ in tier 1 and tier 2 hackathon sponsorships.
+    - name: Growth Lead, OneID (digital identity)
+      context: OneID needed mass adoption of its Web3 digital identity product across the region.
       did:
-        - Directed Marketing, Community and BD as one team, reporting to the Chief Growth Officer with quarterly growth plans.
-        - Ran user activation campaigns that drove mass adoption.
-        - Tracked daily and weekly delivery across Marketing and Product.
+        - Directed Marketing, Community and BD as one cross-functional team, reporting to the Chief Growth Officer.
+        - Proposed and ran quarterly growth strategies.
+        - Ran user activation campaigns and multi-region roadshows in Thailand, Indonesia, the Philippines and Vietnam.
+        - Was the central point of contact tracking daily and weekly delivery across Marketing and Product.
+      results:
+        - $300,000+ in annual revenue growth in 2024.
+        - Mass adoption of OneID digital identity across the region.
 
 - company: OneChain Technology
   role: Business Development Executive
   dates: Jul 2022 – Jan 2023
-  about: Blockchain solutions for the gaming industry.
-  result: 50+ strategic partners onboarded in 6 months
+  where: Vietnam
+  about: Blockchain solutions for gaming companies and GameFi studios in Southeast Asia.
+  facts:
+    - [Scope, Gaming partner acquisition and onboarding]
+    - [Advised, Chief Marketing Officer]
+    - [Pace, 50+ partners in 6 months]
+  context: OneChain was scaling its blockchain infrastructure for gaming and needed studios and partners on board fast.
   did:
-    - Advised the CMO on new business opportunities and network expansion.
-    - Ran the full partner onboarding cycle, from market research and pitching to onboarding.
+    - Advised the CMO on new studio alliances, business opportunities and network expansion.
+    - Ran the full onboarding funnel: deep market research, targeted outbound pitches and contract negotiation with gaming studios.
+    - Explored new collaboration models and expansion strategies.
+  results:
+    - 50+ strategic gaming and blockchain partners onboarded in under 6 months.
 
 - company: KingSpeed
   logo: kingspeed.webp
   role: Assistant to CEO
   dates: Oct 2021 – Jun 2022
-  about: Blockchain gaming startup in Vietnam.
-  result: Closed key partnership deals across Southeast Asia
+  where: Vietnam
+  about: Blockchain gaming and virtual entertainment startup in Vietnam.
+  facts:
+    - [Scope, CEO office, operations and outbound BD]
+    - [Reporting to, CEO]
+    - [Focus, SEA Web3 ecosystem outreach]
+  context: A fast-growing startup that needed one person coordinating the CEO's priorities and closing regional deals.
   did:
-    - Coordinated work across departments for the CEO.
-    - Proposed and tracked quarterly BD plans (research, pipeline reviews, outbound) to keep investor and partner roadmaps on time.
-    - Led B2B partnership outreach across the region.
+    - Coordinated executive initiatives across marketing, tech and community teams for the CEO.
+    - Proposed and tracked quarterly BD plans (research, pipeline reviews, outreach) to keep commitments to investors and partners on time.
+    - Prepared and reviewed quarterly roadmaps and investor due diligence milestones.
+    - Led B2B partnership outreach across Southeast Asia.
+  results:
+    - Closed key target deals across the region and strengthened the brand in the Web3 market.
 
 - company: AEONMALL Ha Dong
   logo: aeonmall.webp
   role: Digital Marketing Executive
   dates: Aug 2019 – Oct 2021
-  about: Japanese shopping mall developer and operator across Asia.
-  result: 10,000+ organic app downloads in the first 6 months
+  where: Hanoi, Vietnam
+  about: Japanese shopping mall developer and operator across Asia (AEON Group).
+  facts:
+    - [Scope, Mobile app launch and agency lead]
+    - [Honor, Employee of the Month, June 2021]
+    - [Result, 10,000+ organic installs]
+  context: AEONMALL Vietnam wanted to bring its shoppers online with a new mobile app and joined-up online and in-mall marketing.
   did:
-    - Led the build and nationwide launch of the AEONMALL Vietnam mobile app, rolled out across branches.
-    - Managed external agencies, timelines, retail research and online and offline campaigns.
-    - Introduced the "Hado" mascot across marketing channels.
+    - Led the build and nationwide launch of the AEONMALL Vietnam mobile app, across digital channels and tenant stores, and rolled it out to every branch.
+    - Managed creative agencies, timelines, app testing and retail market research.
+    - Ran joined-up online and in-mall activation campaigns across social media and retail promotions.
+    - Introduced the "Hado" mascot across the company's marketing channels.
+  results:
+    - 10,000+ organic app downloads in the first 6 months, above target.
     - Named Employee of the Month, June 2021.
 
 - company: Gimasys
   logo: gimasys.webp
   role: Content Collaborator
   dates: Jan 2019 – May 2019
-  about: IT consultancy partnered with Salesforce, Oracle and Google Cloud.
-  result: 25% more B2B event registrations and product conversions
+  where: Hanoi, Vietnam
+  about: Enterprise IT and digital transformation consultancy, partnered with Salesforce, Oracle and Google Cloud.
+  facts:
+    - [Scope, Enterprise B2B content and event lead generation]
+    - [Partners, Salesforce · Oracle · Google Cloud]
+  context: Gimasys needed content that brought enterprise CTOs and CIOs to its Salesforce and Google Cloud events.
   did:
-    - Planned B2B content, SEO and landing page copy for enterprise IT and cloud campaigns.
+    - Wrote B2B content, whitepapers and event landing pages aimed at enterprise CTOs and CIOs.
+    - Improved SEO and landing page copy for Salesforce and Google Cloud event campaigns.
+    - Supported PR for enterprise IT and cloud campaigns.
+  results:
+    - 25% more B2B event registrations and product consultation requests.
