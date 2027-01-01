@@ -1,0 +1,75 @@
+# Work history shown in the Experience section of the home page, newest first.
+# Source: interactive-cv/career-portfolio.md. To add a role, copy a block.
+# "logo" is a file in assets/logos/ (optional). "result" is the headline number.
+- company: Herond Labs
+  logo: herond.webp
+  role: Business Development Collaborator
+  dates: Apr 2026 – Sep 2026
+  about: Blockchain and software lab behind the privacy-first Herond Browser.
+  result: 18% of first prospect meetings became international alliances in 3 months
+  did:
+    - Ran B2B partnership pipelines end to end, from cold outreach and market research to technical alignment and signed agreements.
+    - Set up technical alignment meetings between global partners and Herond's engineering and product teams.
+    - Led global outreach and negotiation strategy.
+
+- company: Ninety Eight (formerly Coin98)
+  logo: coin98.webp
+  role: Business Development Specialist, two leadership tracks
+  dates: May 2023 – Jul 2025
+  about: Leading Vietnamese blockchain and Web3 company.
+  tracks:
+    - name: Senior BD, Viction (Layer-1 blockchain)
+      result: 200+ enterprise investors and strategic partners
+      did:
+        - Led partner relations with C-level contacts and go-to-market plans across Thailand, Indonesia, the Philippines, Malaysia and Vietnam.
+        - Led and mentored a 5 member BD team to hit department KPIs.
+        - Pitched and secured $100,000+ in tier 1 and tier 2 sponsorships for the flagship hackathon.
+        - Built slide decks and data reports the CEO used to pitch tier 1 investors, and presented annual growth roadmaps to the CEO.
+        - Spoke for Viction as a keynote speaker at blockchain conferences and side events.
+    - name: Growth Lead, OneID
+      result: $300,000+ in annual revenue growth in 2024
+      did:
+        - Directed Marketing, Community and BD as one team, reporting to the Chief Growth Officer with quarterly growth plans.
+        - Ran user activation campaigns that drove mass adoption.
+        - Tracked daily and weekly delivery across Marketing and Product.
+
+- company: OneChain Technology
+  role: Business Development Executive
+  dates: Jul 2022 – Jan 2023
+  about: Blockchain solutions for the gaming industry.
+  result: 50+ strategic partners onboarded in 6 months
+  did:
+    - Advised the CMO on new business opportunities and network expansion.
+    - Ran the full partner onboarding cycle, from market research and pitching to onboarding.
+
+- company: KingSpeed
+  logo: kingspeed.webp
+  role: Assistant to CEO
+  dates: Oct 2021 – Jun 2022
+  about: Blockchain gaming startup in Vietnam.
+  result: Closed key partnership deals across Southeast Asia
+  did:
+    - Coordinated work across departments for the CEO.
+    - Proposed and tracked quarterly BD plans (research, pipeline reviews, outbound) to keep investor and partner roadmaps on time.
+    - Led B2B partnership outreach across the region.
+
+- company: AEONMALL Ha Dong
+  logo: aeonmall.webp
+  role: Digital Marketing Executive
+  dates: Aug 2019 – Oct 2021
+  about: Japanese shopping mall developer and operator across Asia.
+  result: 10,000+ organic app downloads in the first 6 months
+  did:
+    - Led the build and nationwide launch of the AEONMALL Vietnam mobile app, rolled out across branches.
+    - Managed external agencies, timelines, retail research and online and offline campaigns.
+    - Introduced the "Hado" mascot across marketing channels.
+    - Named Employee of the Month, June 2021.
+
+- company: Gimasys
+  logo: gimasys.webp
+  role: Content Collaborator
+  dates: Jan 2019 – May 2019
+  about: IT consultancy partnered with Salesforce, Oracle and Google Cloud.
+  result: 25% more B2B event registrations and product conversions
+  did:
+    - Planned B2B content, SEO and landing page copy for enterprise IT and cloud campaigns.
