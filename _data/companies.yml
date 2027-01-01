@@ -1,18 +1,21 @@
 # Companies in the moving logo strip on the home page, in order.
 # To add one: put its official logo in assets/logos/ and copy a block below.
 # "wide: true" is for logos that already spell the name, so the name is not repeated next to it.
+- key: viction
+  name: Viction
+  logo: viction.webp
 - key: herond
   name: Herond Labs
   logo: herond.webp
 - key: coin98
   name: Coin98
   logo: coin98.webp
-- key: viction
-  name: Viction
-  logo: viction.webp
 - key: oneid
   name: OneID
   logo: oneid.svg
+- key: onechain
+  name: OneChain
+  logo: onechain.svg
 - key: kingspeed
   name: KingSpeed
   logo: kingspeed.webp

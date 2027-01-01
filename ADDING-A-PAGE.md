@@ -14,7 +14,7 @@ You write the words in one text file. The header, footer, fonts and colours are 
    Merging it into `main` publishes the page, usually within a few minutes.
 
 The page also appears, newest first, on the list at `/case-studies/` or `/articles/`.
-The home page shows the four newest case studies.
+The home page shows the three newest case studies.
 
 ## The block at the top of the file
 
