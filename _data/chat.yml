@@ -2,7 +2,7 @@
 # q: the suggested question. keys: words that point to this answer. a: the answer.
 # Every fact here is also on the site or in the interactive CV.
 - q: "Who is Dat, in 30 seconds?"
-  keys: [who, about, yourself, introduce, summary, background, overview, dat, ronin, pitch]
+  keys: [who, about, yourself, introduce, summary, background, overview, pitch]
   a: "I'm Tran Tien Dat (Ronin), a business development, partnerships and growth lead with 6+ years across Southeast Asia and an MBA. Highlights: 200+ partners and investors closed at Viction, $300K+ annual revenue growth as Growth Lead at OneID, $100K+ in hackathon sponsorships, and 18% of cold meetings turned into international alliances at Herond Labs."
 
 - q: "Walk me through your experience"
