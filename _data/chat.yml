@@ -1,0 +1,58 @@
+# Answers for the "Ask Dat" chat bubble on every page.
+# q: the suggested question. keys: words that point to this answer. a: the answer.
+# Every fact here is also on the site or in the interactive CV.
+- q: "Who is Dat, in 30 seconds?"
+  keys: [who, about, yourself, introduce, summary, background, overview, dat, ronin, pitch]
+  a: "I'm Tran Tien Dat (Ronin), a business development, partnerships and growth lead with 6+ years across Southeast Asia and an MBA. Highlights: 200+ partners and investors closed at Viction, $300K+ annual revenue growth as Growth Lead at OneID, $100K+ in hackathon sponsorships, and 18% of cold meetings turned into international alliances at Herond Labs."
+
+- q: "Walk me through your experience"
+  keys: [experience, career, timeline, history, roles, jobs, worked, companies, resume, cv, path]
+  a: "Newest first: Herond Labs, BD Collaborator (Apr to Sep 2026). Ninety Eight, formerly Coin98 (May 2023 to Jul 2025), as Senior BD for Viction and Growth Lead for OneID. OneChain Technology, BD Executive (Jul 2022 to Jan 2023). KingSpeed, Assistant to CEO (Oct 2021 to Jun 2022). AEONMALL Ha Dong, Digital Marketing Executive (Aug 2019 to Oct 2021). Gimasys, Content Collaborator (Jan to May 2019)."
+
+- q: "How did you manage 200+ partners?"
+  keys: [200, partners, portfolio, viction, investors, ecosystem, layer, relationships, manage, network]
+  a: "At Viction, the Layer-1 chain under Ninety Eight, I closed 200+ partners and investors: 50 from warm connections and 150 from cold outreach. I led a 5 member BD team across Thailand, Indonesia, the Philippines, Malaysia and Vietnam, handled C-level partner relations, and built the decks the CEO used to pitch tier 1 investors."
+
+- q: "What drove the $300K+ growth?"
+  keys: [300, revenue, growth, oneid, identity, activation, campaigns, arr, cgo]
+  a: "As Growth Lead at OneID in 2024, I reported to the Chief Growth Officer and ran Marketing, Community and BD as one team with one quarterly plan. We ran user activation campaigns and roadshows in Thailand, Indonesia, the Philippines and Vietnam, which drove mass adoption and $300K+ in annual revenue growth."
+
+- q: "What is your best deal story?"
+  keys: [deal, negotiation, negotiate, story, best, infrastructure, 1m, million, price, closed]
+  a: "An infrastructure partner opened with a $1M service package, and the deal looked unlikely to close. I took it over, went straight to the person in charge, and closed at $100K, 90% below the first offer."
+
+- q: "Tell me about the hackathon sponsorships"
+  keys: [hackathon, sponsor, sponsors, sponsorship, 100k, horizon, fundraising, grants, event]
+  a: "I secured more than $100,000 in cash and credits from tier 1 and tier 2 sponsors for the Viction Horizon Startup Hackathon, Ninety Eight's flagship event, and helped bring in its judges and student builders."
+
+- q: "Proof you can open doors fast?"
+  keys: [cold, outreach, herond, conversion, 18, fast, doors, prospecting, alliances, browser, international, global]
+  a: "At Herond Labs I ran global B2B outreach end to end, from market research and first meeting to NDA and commercial MOU. 18% of first prospect meetings became signed international alliances within 3 months. Earlier, at OneChain, I onboarded 50+ gaming and blockchain partners in 6 months."
+
+- q: "What did you do at OneChain and KingSpeed?"
+  keys: [onechain, kingspeed, gaming, gamefi, ceo, assistant, chief, staff, 50]
+  a: "At OneChain Technology I advised the CMO and ran the full partner onboarding funnel, bringing on 50+ gaming and blockchain partners in 6 months. At KingSpeed I was Assistant to the CEO: I coordinated marketing, tech and community teams, tracked quarterly BD plans against investor commitments, and led partnership outreach across Southeast Asia."
+
+- q: "What about your marketing background?"
+  keys: [marketing, aeon, aeonmall, app, downloads, 10k, mascot, hado, gimasys, content, seo, award, month]
+  a: "At AEONMALL Ha Dong I led the nationwide launch of the AEONMALL Vietnam app, with 10,000+ organic downloads in the first 6 months, introduced the Hado mascot, and was named Employee of the Month in June 2021. Before that, at Gimasys, my B2B content and SEO work lifted event registrations and product inquiries by 25%."
+
+- q: "What AI skills have you built?"
+  keys: [ai, skills, agent, automation, claude, gemini, prompt, tools, workflow, built]
+  a: "Six custom AI skills: gtemas-cold-outreach (segments leads and drafts outreach sequences), research-to-playbook, package-code-guide, get-more-perspectives, master-questioner and prompt-gen. My CV is an installable skill too: npx skills add datdata231/interactive-cv. Day to day I use Claude, Gemini, NotebookLM, Notion and Canva."
+
+- q: "What's your education?"
+  keys: [education, mba, degree, university, simi, staffordshire, buv, study, school, qualification]
+  a: "An MBA from the Swiss Institute of Management and Innovation (SIMI), and a BA (Hons) in Marketing Management from Staffordshire University at British University Vietnam."
+
+- q: "What roles are you open to?"
+  keys: [open, roles, hire, hiring, available, availability, looking, job, position, remote, relocate, where, location, based]
+  a: "Senior BD, Partnerships, Growth and Executive Strategy roles across Southeast Asia, remote or hybrid. I'm also open to speaking and mentoring invitations. I'm based in Vietnam."
+
+- q: "Which languages do you speak?"
+  keys: [language, languages, english, vietnamese, speak]
+  a: "Vietnamese (native) and English (professional working proficiency)."
+
+- q: "How do I contact Dat?"
+  keys: [contact, email, reach, linkedin, call, talk, meet, schedule, phone]
+  a: "Email dattt231@gmail.com or message me on LinkedIn (linkedin.com/in/dattt2311). If you send the job description, I'll reply with how my experience maps to it."
