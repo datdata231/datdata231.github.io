@@ -1,136 +1,170 @@
 ---
 layout: default
 title: "Ask before you pitch"
-description: "How I open a partnership: diagnose with questions, stress-test the answer from several sides, then write it down so the team can repeat it."
+description: "How I open a partnership: diagnose with questions, stress-test the answer from several sides, then turn it into a play the team can repeat."
 ---
 <style>
-.hw{padding:48px 0 40px}
-.hw h1{font-size:clamp(40px,7vw,76px);line-height:1;letter-spacing:-.04em;margin:6px 0 18px}
-.hw .intro{font-size:19px;color:var(--muted);max-width:640px}
-.hw h2{font-size:clamp(26px,4vw,38px);letter-spacing:-.03em;margin:72px 0 8px}
-.hw .sub{color:var(--muted);margin-bottom:24px;max-width:620px}
-.tldr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:36px}
-.tldr div{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px}
-.tldr b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--red);margin-bottom:8px}
-.tldr p{font-size:15px}
-.tldr code{font-size:13px;background:#efede7;border-radius:8px;padding:2px 6px;display:inline-block;margin:2px 0}
-.flow{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;margin-top:20px}
-.flow svg{width:100%;height:auto;display:block}
-.qt{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
-.qt div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px}
-.qt .ic{font-size:26px}.qt h3{font-size:16px;margin:8px 0 6px;letter-spacing:-.01em}.qt p{font-size:14px;color:var(--muted);font-style:italic}
-.rules{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-.rules span{background:var(--ink);color:#fff;border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600}
-.rules span b{color:var(--red)}
-.vs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.vs div{border-radius:var(--r);padding:24px}
-.vs .bad{background:#efede7}.vs .good{background:var(--ink);color:#fff}
-.vs h3{font-size:20px;margin-bottom:12px}.vs li{margin:8px 0 8px 18px;font-size:15px}
-.vs .good h3{color:var(--red)}
+.hw{padding:40px 0 40px}
+.hw h1{font-size:clamp(40px,8vw,80px);line-height:1;letter-spacing:-.04em;margin:6px 0 14px}
+.hw .intro{font-size:18px;color:var(--muted);max-width:560px}
+.hw h2{font-size:clamp(26px,5vw,40px);letter-spacing:-.03em;margin:80px 0 6px;display:flex;align-items:center;gap:12px}
+.hw h2 .num{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-size:20px;color:#fff;flex:none}
+.hw .sub{color:var(--muted);margin-bottom:22px}
+.c1{background:var(--red)}.c2{background:var(--blue)}.c3{background:var(--ink)}
+.funnel{display:flex;flex-direction:column;align-items:center;gap:6px;margin-top:36px}
+.funnel div{color:#fff;font-weight:800;text-align:center;padding:16px 10px;border-radius:18px;font-size:clamp(14px,3.6vw,18px)}
+.funnel small{display:block;font-weight:600;opacity:.85;font-size:13px}
+.f1{width:100%;max-width:640px;background:#ffb3ad}.f2{width:78%;max-width:500px;background:#ff7a70}.f3{width:56%;max-width:360px;background:var(--red)}.f4{width:36%;max-width:240px;background:var(--ink)}
+.loop{display:grid;grid-template-columns:repeat(3,1fr);align-items:start;margin-top:28px}
+.node{display:flex;flex-direction:column;align-items:center;text-align:center;position:relative}
+.node .ball{width:clamp(96px,22vw,150px);height:clamp(96px,22vw,150px);border-radius:50%;display:grid;place-items:center;font-size:clamp(40px,9vw,60px);box-shadow:0 18px 40px -18px rgba(0,0,0,.4)}
+.node b{margin-top:14px;font-size:20px;letter-spacing:-.02em}
+.node span{color:var(--muted);font-size:14px}
+.node:not(:last-child)::after{content:"→";position:absolute;right:-14px;top:calc(clamp(96px,22vw,150px)/2 - 24px);font-size:36px;font-weight:800;color:var(--ink)}
+.loopback{margin:22px auto 0;width:fit-content;border:2px dashed var(--red);color:var(--red);border-radius:999px;padding:8px 18px;font-weight:700;font-size:14px}
+.wheelwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+.wheel{position:relative;width:min(100%,380px);aspect-ratio:1;margin:0 auto;border-radius:50%;background:conic-gradient(#ff3b2f 0 72deg,#ff7a1a 72deg 144deg,#f2b705 144deg 216deg,#2f6bff 216deg 288deg,#8b5cf6 288deg 360deg)}
+.wheel::after{content:"";position:absolute;inset:30%;border-radius:50%;background:var(--bg)}
+.wheel .hub{position:absolute;inset:30%;z-index:2;display:grid;place-items:center;text-align:center;font-weight:800;font-size:clamp(14px,3.4vw,18px);line-height:1.15}
+.wheel button{position:absolute;z-index:3;width:22%;aspect-ratio:1;border-radius:50%;border:3px solid #fff;background:rgba(255,255,255,.25);font-size:clamp(22px,5vw,32px);cursor:pointer;transform:translate(-50%,-50%);transition:.2s}
+.wheel button:hover,.wheel button.on{background:#fff;transform:translate(-50%,-50%) scale(1.12)}
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;min-height:190px}
+.qcard .t{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.1em}
+.qcard .q{font-size:clamp(20px,4.4vw,28px);font-weight:800;letter-spacing:-.02em;margin:10px 0}
+.qcard p{color:var(--muted);font-size:15px}
+.hint{font-size:13px;color:var(--muted);margin-top:10px;text-align:center}
+.rules{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}
+.rules div{background:var(--ink);color:#fff;border-radius:22px;padding:18px;text-align:center}
+.rules .big{font-size:34px;font-weight:800;color:var(--red);line-height:1}
+.rules p{font-size:14px;margin-top:8px;color:#d8d8e0}
+.seats{position:relative;width:min(100%,460px);aspect-ratio:1;margin:10px auto 0}
+.seats .tbl{position:absolute;inset:32%;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;text-align:center;font-weight:800;font-size:clamp(13px,3.2vw,17px);padding:8px;z-index:2}
+.seats::before{content:"";position:absolute;inset:16%;border-radius:50%;border:3px dashed var(--line)}
+.seat{position:absolute;transform:translate(-50%,-50%);width:27%;aspect-ratio:1;border-radius:50%;border:none;background:var(--card);box-shadow:0 10px 30px -14px rgba(0,0,0,.35);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;font:inherit;transition:.2s;z-index:3}
+.seat i{font-style:normal;font-size:clamp(24px,6vw,36px)}
+.seat span{font-size:clamp(11px,2.6vw,13px);font-weight:700}
+.seat.on,.seat:hover{background:#e6ecff;transform:translate(-50%,-50%) scale(1.1)}
+.seatq{margin:18px auto 0;max-width:460px;background:#e6ecff;border-radius:22px;padding:18px 22px;text-align:center;font-size:clamp(17px,4vw,21px);font-weight:700;min-height:64px}
+.machine{display:grid;grid-template-columns:1fr auto 1fr;gap:16px;align-items:center;margin-top:20px}
+.stack{display:flex;flex-direction:column;gap:10px}
+.stack div{border-radius:16px;padding:14px 16px;font-weight:700;display:flex;gap:10px;align-items:center}
+.in div{background:#efede7}.out div{background:#ffe9e7}
+.stack i{font-style:normal;font-size:24px}
+.box{width:clamp(110px,24vw,170px);aspect-ratio:1;border-radius:32px;background:var(--ink);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;box-shadow:0 18px 40px -18px rgba(0,0,0,.5)}
+.box i{font-style:normal;font-size:clamp(40px,9vw,56px)}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.vs .h{font-weight:800;font-size:20px;text-align:center;padding:12px;border-radius:18px}
+.vs .bad.h{background:#efede7}.vs .good.h{background:var(--ink);color:var(--red)}
+.vs .cell{border-radius:18px;padding:16px;display:flex;gap:12px;align-items:center;font-weight:600;font-size:15px}
+.vs .cell i{font-style:normal;font-size:26px}
+.vs .bad.cell{background:#efede7;color:var(--muted)}.vs .good.cell{background:#fff;border:2px solid var(--ink)}
 .proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.proof a,.proof div{display:block;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;transition:.25s}
+.proof a,.proof .p{display:block;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px;transition:.25s}
 .proof a:hover{border-color:var(--ink)}
-.proof .n{font-size:40px;font-weight:800;letter-spacing:-.04em;color:var(--red);line-height:1}
-.proof h3{font-size:17px;margin:10px 0 6px}.proof p{font-size:14px;color:var(--muted)}
-.try{margin-top:72px;background:var(--ink);color:#fff;border-radius:var(--r);padding:36px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-.try h2{margin:0;color:#fff}.try p{color:#b8b8c4;margin-top:6px}
+.proof .st{display:flex;gap:6px;margin-bottom:14px}
+.proof .st b{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;color:#fff;font-size:15px}
+.proof .st b.off{background:#e4e1d8}
+.proof .n{font-size:46px;font-weight:800;letter-spacing:-.04em;color:var(--red);line-height:1}
+.proof h3{font-size:17px;margin:10px 0 4px}.proof p{font-size:14px;color:var(--muted)}
+.try{margin-top:80px;background:var(--ink);color:#fff;border-radius:var(--r);padding:32px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.try h2{margin:0;color:#fff;font-size:28px}.try p{color:#b8b8c4;margin-top:6px}
 .try .btn.ghost{border-color:#fff;color:#fff}.try .btn.ghost:hover{background:#fff;color:var(--ink)}
-@media(max-width:820px){.tldr{grid-template-columns:1fr 1fr}.qt{grid-template-columns:1fr 1fr}.vs,.proof{grid-template-columns:1fr}}
+@media(max-width:820px){
+.loop{grid-template-columns:1fr;gap:40px}
+.node:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-40px;transform:translateX(-50%)}
+.wheelwrap{grid-template-columns:1fr}
+.rules{grid-template-columns:1fr 1fr}
+.machine{grid-template-columns:1fr}.box{margin:0 auto}
+.proof{grid-template-columns:1fr}
+}
 </style>
 <main class="wrap hw">
 <div class="label">How I work · Method 01</div>
 <h1>Ask before you pitch.</h1>
-<p class="intro">Most stalled deals I've seen had a pitch aimed at the wrong problem, or at the wrong person. So I start with questions, test the answer from several sides, and only then write the pitch down.</p>
+<p class="intro">Questions first. Pitch last.</p>
 
-<div class="tldr">
-<div><b>Problem</b><p>A pitch built on a guess wastes the meeting and the relationship.</p></div>
-<div><b>Approach</b><p>Diagnose → Stress-test → Codify.</p></div>
-<div><b>Outcome</b><p>The partner names the real problem, and the team gets a play it can repeat.</p></div>
-<div><b>AI skills I built for it</b><p><code>master-questioner</code> <code>get-more-perspectives</code> <code>research-to-playbook</code></p></div>
+<div class="funnel" aria-label="From many guesses to one pitch">
+<div class="f1">🤔 Many guesses<small>what we think they need</small></div>
+<div class="f2">❓ Questions<small>3–5, one at a time</small></div>
+<div class="f3">🎯 1 real problem<small>in their words</small></div>
+<div class="f4">💬 1 pitch</div>
 </div>
 
 <h2>The loop</h2>
-<p class="sub">Three steps, then around again for the next account.</p>
-<div class="flow">
-<svg viewBox="0 0 900 300" role="img" aria-label="Diagnose with 3 to 5 questions, then stress-test with 3 to 5 viewpoints, then codify into one playbook, then loop back for the next account">
-<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0d0d12"/></marker></defs>
-<g font-family="inherit" text-anchor="middle">
-<circle cx="150" cy="130" r="95" fill="#ffe9e7"/><text x="150" y="108" font-size="40">❓</text><text x="150" y="148" font-size="22" font-weight="800" fill="#0d0d12">Diagnose</text><text x="150" y="174" font-size="15" fill="#5d5d6b">3–5 questions</text>
-<circle cx="450" cy="130" r="95" fill="#e6ecff"/><text x="450" y="108" font-size="40">🔀</text><text x="450" y="148" font-size="22" font-weight="800" fill="#0d0d12">Stress-test</text><text x="450" y="174" font-size="15" fill="#5d5d6b">3–5 viewpoints</text>
-<circle cx="750" cy="130" r="95" fill="#0d0d12"/><text x="750" y="108" font-size="40">📘</text><text x="750" y="148" font-size="22" font-weight="800" fill="#fff">Codify</text><text x="750" y="174" font-size="15" fill="#b8b8c4">1 repeatable play</text>
-<path d="M252 130H340" stroke="#0d0d12" stroke-width="3" marker-end="url(#ar)"/>
-<path d="M552 130H640" stroke="#0d0d12" stroke-width="3" marker-end="url(#ar)"/>
-<path d="M750 232C750 290 150 290 150 236" fill="none" stroke="#ff3b2f" stroke-width="3" stroke-dasharray="8 8" marker-end="url(#ar)"/>
-<text x="450" y="284" font-size="15" font-weight="700" fill="#ff3b2f">next account</text>
-</g></svg>
+<div class="loop">
+<div class="node"><div class="ball" style="background:#ffe9e7">❓</div><b>Diagnose</b><span>3–5 questions</span></div>
+<div class="node"><div class="ball" style="background:#e6ecff">🔀</div><b>Stress-test</b><span>3–5 viewpoints</span></div>
+<div class="node"><div class="ball" style="background:var(--ink)">📘</div><b>Codify</b><span>1 repeatable play</span></div>
 </div>
+<div class="loopback">↺ next account</div>
 
-<h2>❓ 1 · Diagnose</h2>
-<p class="sub">I ask, the partner answers. Five kinds of question, each tuned to their situation.</p>
-<div class="qt">
-<div><div class="ic">🧱</div><h3>Expose assumptions</h3><p>"What does everyone here treat as obvious?"</p></div>
-<div><div class="ic">🔁</div><h3>Reverse cause and effect</h3><p>"What new problem is today's fix creating?"</p></div>
-<div><div class="ic">🎭</div><h3>Make it a metaphor</h3><p>"If your product were hired, what's its job title?"</p></div>
-<div><div class="ic">🛡️</div><h3>Test the edge</h3><p>"If a rival copied your message, what couldn't they copy?"</p></div>
-<div><div class="ic">❤️</div><h3>Find the feeling</h3><p>"Are you moving toward something, or away from it?"</p></div>
+<h2><span class="num c1">1</span>Diagnose</h2>
+<p class="sub">5 kinds of question. Tap one.</p>
+<div class="wheelwrap">
+<div class="wheel" id="wheel"><div class="hub">5 question<br>types</div></div>
+<div><div class="qcard" id="qcard"></div><p class="hint">Tap the icons on the wheel</p></div>
 </div>
 <div class="rules">
-<span><b>1</b> question at a time</span>
-<span>Vague answer → ask for a <b>real number</b></span>
-<span>Stop after <b>3–5</b> and say it back</span>
-<span>They say the conclusion, <b>not me</b></span>
+<div><div class="big">1</div><p>question at a time</p></div>
+<div><div class="big">🔢</div><p>vague answer? ask for a real number</p></div>
+<div><div class="big">3–5</div><p>then stop and say it back</p></div>
+<div><div class="big">🗣️</div><p>they say the conclusion, not me</p></div>
 </div>
 
-<h2>🔀 2 · Stress-test</h2>
-<p class="sub">Before I commit to a deal or a roadmap, I look at it from 3 to 5 seats around the table.</p>
-<div class="flow">
-<svg viewBox="0 0 900 260" role="img" aria-label="One decision in the middle, looked at from five viewpoints: their CEO, finance, engineering, the end user, and the skeptic">
-<g font-family="inherit" text-anchor="middle">
-<g stroke="#e4e1d8" stroke-width="3"><path d="M450 130L130 60"/><path d="M450 130L130 200"/><path d="M450 130L770 60"/><path d="M450 130L770 200"/><path d="M450 130L450 30"/></g>
-<rect x="340" y="95" width="220" height="70" rx="35" fill="#0d0d12"/><text x="450" y="137" font-size="20" font-weight="800" fill="#fff">The decision</text>
-<g font-size="15" font-weight="700" fill="#0d0d12">
-<rect x="40" y="38" width="180" height="44" rx="22" fill="#e6ecff"/><text x="130" y="66">👔 Their CEO</text>
-<rect x="40" y="178" width="180" height="44" rx="22" fill="#e6ecff"/><text x="130" y="206">💰 Finance</text>
-<rect x="680" y="38" width="180" height="44" rx="22" fill="#e6ecff"/><text x="770" y="66">🛠️ Engineering</text>
-<rect x="680" y="178" width="180" height="44" rx="22" fill="#e6ecff"/><text x="770" y="206">🙋 End user</text>
-<rect x="360" y="8" width="180" height="44" rx="22" fill="#ffe9e7"/><text x="450" y="36">🤨 The skeptic</text>
-</g></g></svg>
-</div>
-<p class="sub" style="margin-top:12px;font-size:14px">The seats change with each deal. These five are an example.</p>
+<h2><span class="num c2">2</span>Stress-test</h2>
+<p class="sub">One decision, 5 seats at the table. Tap a seat.</p>
+<div class="seats" id="seats"><div class="tbl">The<br>decision</div></div>
+<div class="seatq" id="seatq"></div>
 
-<h2>📘 3 · Codify</h2>
-<p class="sub">What worked becomes a play the team can run without me in the room.</p>
-<div class="flow">
-<svg viewBox="0 0 900 200" role="img" aria-label="Research, documents and meeting notes go in; a playbook with who to target, the pitch, objections and next steps comes out">
-<g font-family="inherit" text-anchor="middle" font-size="15" font-weight="700">
-<rect x="20" y="20" width="200" height="44" rx="14" fill="#efede7"/><text x="120" y="48" fill="#0d0d12">📄 Technical docs</text>
-<rect x="20" y="78" width="200" height="44" rx="14" fill="#efede7"/><text x="120" y="106" fill="#0d0d12">🔎 Market research</text>
-<rect x="20" y="136" width="200" height="44" rx="14" fill="#efede7"/><text x="120" y="164" fill="#0d0d12">🗒️ Meeting answers</text>
-<path d="M230 100H370" stroke="#0d0d12" stroke-width="3"/><path d="M362 92L372 100L362 108" fill="none" stroke="#0d0d12" stroke-width="3"/>
-<rect x="380" y="40" width="200" height="120" rx="24" fill="#0d0d12"/><text x="480" y="96" font-size="32">📘</text><text x="480" y="130" fill="#fff" font-size="18">Playbook</text>
-<path d="M590 100H650" stroke="#0d0d12" stroke-width="3"/>
-<rect x="660" y="12" width="220" height="38" rx="19" fill="#ffe9e7"/><text x="770" y="37" fill="#0d0d12">🎯 Who to target</text>
-<rect x="660" y="58" width="220" height="38" rx="19" fill="#ffe9e7"/><text x="770" y="83" fill="#0d0d12">💬 The pitch</text>
-<rect x="660" y="104" width="220" height="38" rx="19" fill="#ffe9e7"/><text x="770" y="129" fill="#0d0d12">🧱 Objections</text>
-<rect x="660" y="150" width="220" height="38" rx="19" fill="#ffe9e7"/><text x="770" y="175" fill="#0d0d12">➡️ Next steps</text>
-</g></svg>
+<h2><span class="num c3">3</span>Codify</h2>
+<p class="sub">What worked becomes a play anyone on the team can run.</p>
+<div class="machine">
+<div class="stack in"><div><i>📄</i>Technical docs</div><div><i>🔎</i>Market research</div><div><i>🗒️</i>Their answers</div></div>
+<div class="box"><i>📘</i>Playbook</div>
+<div class="stack out"><div><i>🎯</i>Who to target</div><div><i>💬</i>The pitch</div><div><i>🧱</i>Objections</div><div><i>➡️</i>Next steps</div></div>
 </div>
 
-<h2>⚖️ The usual way vs. this way</h2>
+<h2>⚖️ Pitch first vs. ask first</h2>
 <div class="vs">
-<div class="bad"><h3>Pitch first</h3><ul><li>Deck before discovery</li><li>One champion's view stands for the whole company</li><li>Each new rep starts from zero</li></ul></div>
-<div class="good"><h3>Ask first</h3><ul><li>Their words before my deck</li><li>3–5 seats checked before I commit</li><li>Every win leaves a play behind</li></ul></div>
+<div class="bad h">Pitch first</div><div class="good h">Ask first</div>
+<div class="bad cell"><i>📊</i>Deck before discovery</div><div class="good cell"><i>🗣️</i>Their words before my deck</div>
+<div class="bad cell"><i>👤</i>1 champion's view</div><div class="good cell"><i>👥</i>5 seats checked</div>
+<div class="bad cell"><i>🔄</i>Every rep starts at zero</div><div class="good cell"><i>📘</i>Every win leaves a play</div>
 </div>
 
-<h2>📍 Where it shows up in my work</h2>
+<h2>📍 Where it shows up</h2>
 <div class="proof">
-<a href="/case-studies/infrastructure-negotiation/"><div class="n">90%</div><h3>Found who held the pen</h3><p>A $1M quote closed at $100K once I negotiated with the person in charge. →</p></a>
-<div><div class="n">18%</div><h3>Aligned before the MOU</h3><p>At Herond I ran technical alignment sessions between partners and engineering. 18% of first meetings became signed alliances in 3 months.</p></div>
-<a href="/case-studies/viction-partnerships/"><div class="n">5</div><h3>One plan per market</h3><p>At Viction I built a market entry plan for each of 5 countries, across 200+ partners. →</p></a>
+<a href="/case-studies/infrastructure-negotiation/"><div class="st"><b class="c1">1</b><b class="off">2</b><b class="off">3</b></div><div class="n">90%</div><h3>Found who held the pen</h3><p>$1M quote → $100K deal, once I negotiated with the person in charge. →</p></a>
+<div class="p"><div class="st"><b class="off">1</b><b class="c2">2</b><b class="off">3</b></div><div class="n">18%</div><h3>Aligned before the MOU</h3><p>Herond: partner and engineering alignment sessions. 18% of first meetings → signed alliances in 3 months.</p></div>
+<a href="/case-studies/viction-partnerships/"><div class="st"><b class="off">1</b><b class="off">2</b><b class="c3">3</b></div><div class="n">5</div><h3>One play per market</h3><p>Viction: a market entry plan for each of 5 countries, 200+ partners. →</p></a>
 </div>
 
 <div class="try">
-<div><h2>See the skills behind it</h2><p>All three are in my interactive CV, with the other AI skills I built.</p></div>
-<a class="btn ghost" href="https://datdata231.github.io/interactive-cv/">Open interactive CV →</a>
+<div><h2>🤖 The AI skills behind it</h2><p>master-questioner · get-more-perspectives · research-to-playbook</p></div>
+<a class="btn ghost" href="https://datdata231.github.io/interactive-cv/">See them in my interactive CV →</a>
 </div>
 </main>
+<script>
+{
+const Q=[
+{i:'🧱',c:'#ff3b2f',t:'Expose assumptions',q:'"What does everyone here treat as obvious?"',p:'Finds the belief nobody has checked.'},
+{i:'🔁',c:'#ff7a1a',t:'Reverse cause and effect',q:'"What new problem is today\'s fix creating?"',p:'Finds where the solution causes the next problem.'},
+{i:'🎭',c:'#d99a00',t:'Make it a metaphor',q:'"If your product were hired, what\'s its job title?"',p:'Shows what the product really is.'},
+{i:'🛡️',c:'#2f6bff',t:'Test the edge',q:'"If a rival copied your message, what couldn\'t they copy?"',p:'Separates real strength from marketing.'},
+{i:'❤️',c:'#8b5cf6',t:'Find the feeling',q:'"Are you moving toward something, or away from it?"',p:'Finds the motive behind a "rational" choice.'}];
+const w=document.getElementById('wheel'),qc=document.getElementById('qcard');
+function showQ(k){const x=Q[k];qc.innerHTML='<div class="t" style="color:'+x.c+'">'+x.i+' '+x.t+'</div><div class="q">'+x.q+'</div><p>'+x.p+'</p>';w.querySelectorAll('button').forEach((b,j)=>b.classList.toggle('on',j===k))}
+Q.forEach((x,k)=>{const a=(k*72+36-90)*Math.PI/180,b=document.createElement('button');b.type='button';b.textContent=x.i;b.setAttribute('aria-label',x.t);b.style.left=(50+35*Math.cos(a))+'%';b.style.top=(50+35*Math.sin(a))+'%';b.onclick=()=>showQ(k);w.appendChild(b)});
+showQ(0);
+const S=[
+{i:'👔',n:'Their CEO',q:'"Does this move our big number this year?"'},
+{i:'💰',n:'Finance',q:'"What does it cost, and when does it pay back?"'},
+{i:'🛠️',n:'Engineering',q:'"Can we build and run this with the team we have?"'},
+{i:'🙋',n:'End user',q:'"Will I notice, and will I care?"'},
+{i:'🤨',n:'Skeptic',q:'"What has to be true for this to fail?"'}];
+const st=document.getElementById('seats'),sq=document.getElementById('seatq');
+function showS(k){sq.textContent=S[k].i+' '+S[k].q;st.querySelectorAll('.seat').forEach((b,j)=>b.classList.toggle('on',j===k))}
+S.forEach((x,k)=>{const a=(k*72-90)*Math.PI/180,b=document.createElement('button');b.type='button';b.className='seat';b.innerHTML='<i>'+x.i+'</i><span>'+x.n+'</span>';b.style.left=(50+38*Math.cos(a))+'%';b.style.top=(50+38*Math.sin(a))+'%';b.onclick=()=>showS(k);st.appendChild(b)});
+showS(0);
+}
+</script>
